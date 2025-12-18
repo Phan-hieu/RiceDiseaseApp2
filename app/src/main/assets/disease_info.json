@@ -1,0 +1,27 @@
+{
+  "brown_spot": {
+    "name": "Bệnh Đốm Nâu (Tiêm Lửa)",
+    "symptoms": "Đốm nhỏ tròn hoặc bầu dục màu nâu đỏ trên lá, có quầng vàng. Cây còi cọc, kém phát triển.",
+    "solution": "Đất thiếu dinh dưỡng. Cần bón thêm Kali, Silic. Phun thuốc: Tilt Super, Anvil, Amistar Top."
+  },
+  "leaf_blast": {
+    "name": "Bệnh Đạo Ôn Lá (Cháy Lá)",
+    "symptoms": "Vết bệnh hình thoi (mắt én), viền nâu đỏ, tâm trắng xám. Nặng sẽ gây cháy khô toàn bộ lá.",
+    "solution": "Giữ nước ruộng ổn định. Phun sớm các thuốc: Fuji-one, Beam, Filia, Ninja, Trizole."
+  },
+  "neck_blast": {
+    "name": "Bệnh Đạo Ôn Cổ Bông",
+    "symptoms": "Vết bệnh màu nâu xám bao quanh cổ bông, làm cổ bông bị thối, khô tóp. Bông lúa bị bạc trắng (lép) hoặc gãy gục.",
+    "solution": "Phun phòng ngừa 2 lần: khi lúa trổ lẹt xẹt và khi lúa trổ đều. Thuốc đặc trị: Beam, Filia, Fuji-one, Ninja."
+  },
+  "healthy": {
+    "name": "Cây Lúa Khỏe Mạnh",
+    "symptoms": "Lá xanh tốt, sạch bệnh, không có vết lạ.",
+    "solution": "Tiếp tục chăm sóc, duy trì mực nước và bón phân cân đối."
+  },
+  "background": {
+    "name": "Không nhận diện được",
+    "symptoms": "Ảnh bị mờ, rung, thiếu sáng hoặc không phải là lá lúa.",
+    "solution": "Vui lòng đưa máy lại gần hơn, giữ yên tay và chụp lại."
+  }
+}

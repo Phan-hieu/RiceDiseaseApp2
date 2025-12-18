@@ -1,0 +1,5 @@
+Background
+Brown_spot
+Healthy
+Leaf_blast
+Neck_Blast
